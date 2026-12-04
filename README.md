@@ -195,7 +195,7 @@ This repository runs a scheduled GitHub Action (every 6 hours) to detect a speci
 | qst_Game | [0xa9b3c3...](https://etherscan.io/address/0xa9b3c3c1187575c1fee805bd7521c4175bdbec15) | **0.0000** | DRAINED | 2026-11-25 |
 | fast_GAME | [0xd877fd...](https://etherscan.io/address/0xd877fd49fee626142c80ea26d4d0da0ac5899fb2) | **0.0000** | DRAINED | 2026-11-27 |
 
-*Last Updated: 2026-12-03 14:34:25 UTC*
+*Last Updated: 2026-12-04 09:42:45 UTC*
 <!-- SCAM_LIST_END -->
 
 ## 🛠️ How it Works
