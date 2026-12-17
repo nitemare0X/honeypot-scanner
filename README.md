@@ -18,6 +18,7 @@ This repository runs a scheduled GitHub Action (every 6 hours) to detect a speci
 <!-- SCAM_LIST_START -->
 | Name | Address | Balance | Status | First Seen |
 |---|---|---|---|---|
+| fast_GAME | [0x4f05ea...](https://etherscan.io/address/0x4f05ea755253a661bc11a002c50b80a7ff0c316a) | **0.0100** | ACTIVE | 2026-12-17 |
 | Owl_Treasure | [0x777791...](https://etherscan.io/address/0x7777915efd4fa386104914c264242d40ec4b451a) | **0.0000** | DRAINED | 2025-12-03 |
 | Owl_Treasure | [0x777784...](https://etherscan.io/address/0x77778420b93c8c6dae434f684cbff2300f847da0) | **0.0000** | DRAINED | 2025-12-04 |
 | Owl_Treasure | [0x77771c...](https://etherscan.io/address/0x77771c09423b1a8c3e30271a925c33bf6d187e22) | **0.0000** | DRAINED | 2025-12-04 |
@@ -197,7 +198,7 @@ This repository runs a scheduled GitHub Action (every 6 hours) to detect a speci
 | fast_GAME | [0xd9141f...](https://etherscan.io/address/0xd9141f6cfd0b60845c9b8c0df76cd9b6be20af89) | **0.0000** | DRAINED | 2026-12-06 |
 | fast_GAME | [0x242a44...](https://etherscan.io/address/0x242a44b947e61bc50964bde105d746585da5ca3d) | **0.0000** | DRAINED | 2026-12-08 |
 
-*Last Updated: 2026-12-17 04:28:57 UTC*
+*Last Updated: 2026-12-17 12:30:05 UTC*
 <!-- SCAM_LIST_END -->
 
 ## 🛠️ How it Works
